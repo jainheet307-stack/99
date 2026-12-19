@@ -1,4 +1,4 @@
-const CACHE = "navanu-yatra-v1";
+const CACHE = "navanu-yatra-v2";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./idol.jpg", "./hill.jpg"];
 
 self.addEventListener("install", event => {

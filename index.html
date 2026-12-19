@@ -519,7 +519,22 @@ async function initDb(){
 render();
 Promise.race([initDb(),new Promise(r=>setTimeout(r,10000))]);
 if("serviceWorker" in navigator){
-  window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+  const hadController=navigator.serviceWorker.controller;
+  window.addEventListener("load",()=>{
+    navigator.serviceWorker.register("./sw.js").then(registration=>{
+      registration.addEventListener("updatefound",()=>{
+        toast(L("Update downloading…","अपडेट डाउनलोड हो रहा है…"));
+      });
+    }).catch(()=>{});
+  });
+  let refreshing=false;
+  navigator.serviceWorker.addEventListener("controllerchange",()=>{
+    if(hadController && navigator.serviceWorker.controller && !refreshing){
+      refreshing=true;
+      toast(L("Update installed — refreshing","अपडेट इंस्टॉल हुआ — रीफ्रेश हो रहा है"));
+      setTimeout(()=>location.reload(),500);
+    }
+  });
 }
 </script>
 
