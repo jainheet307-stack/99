@@ -1,5 +1,5 @@
-const CACHE = "navanu-yatra-v2";
-const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./idol.jpg", "./hill.jpg"];
+const CACHE = "navanu-yatra-v3";
+const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./idol.jpg", "./hill.jpg"];
 
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)));
