@@ -1,0 +1,523 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Navanu Yatra</title>
+<meta name="claude:search" content="A phone-style companion for a Navanu Yatra at Shatrunjaya, Palitana in January and February 2027. Count the 108 climbs, tick the daily kriya and vows, keep a Navkarwali jaap count, and follow the brochure schedule including the 12 gau chhari palak sangh. English and Hindi. Saffron, gold and dusk-blue look taken from Palitana temple photos.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Tiro+Devanagari+Hindi&display=swap">
+<style>
+:root{
+  /* Layout: a dusk-blue bar and hero over a sandstone ground; gold double-framed cards echo the brochure cartouches; four-tab phone app. */
+  --bg:#F5EBD7; --surface:#FFFAF0; --fg:#1E2340; --muted:#5A5F7C;
+  --line:#D2B676; --line-soft:#E6D5AE; --track:#E7D6B1;
+  --saffron:#E07A10; --vermilion:#B5281C; --gold:#A87A12; --gold-text:#7A5608; --sky:#2B5CA8;
+  --bar:#1F3F76; --bar-fg:#FBEFD6; --hero1:#1B376B; --hero2:#3A64A8; --glow:rgba(241,179,94,.6);
+  --btn:#B5281C; --on-btn:#FFFFFF; --ink-on:#231405; --tab-on:#B5281C; --lattice:#E8C06A;
+  --f-display:"Tiro Devanagari Hindi","Noto Serif Devanagari",Georgia,serif;
+  --f-body:"Mukta","Noto Sans Devanagari",system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#10142B; --surface:#1A2040; --fg:#F4EAD3; --muted:#AAB0CE;
+    --line:#6A5B2E; --line-soft:#2C3358; --track:#2C3358;
+    --saffron:#F5A03A; --vermilion:#FF7A66; --gold:#E8C06A; --gold-text:#E8C06A; --sky:#8DB2EE;
+    --bar:#0B0F24; --bar-fg:#F4EAD3; --hero1:#0B0F24; --hero2:#26367A; --glow:rgba(232,160,70,.5);
+    --btn:#FF7A66; --on-btn:#2A0A05; --tab-on:#F5A03A; --lattice:#E8C06A;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#10142B; --surface:#1A2040; --fg:#F4EAD3; --muted:#AAB0CE;
+  --line:#6A5B2E; --line-soft:#2C3358; --track:#2C3358;
+  --saffron:#F5A03A; --vermilion:#FF7A66; --gold:#E8C06A; --gold-text:#E8C06A; --sky:#8DB2EE;
+  --bar:#0B0F24; --bar-fg:#F4EAD3; --hero1:#0B0F24; --hero2:#26367A; --glow:rgba(232,160,70,.5);
+  --btn:#FF7A66; --on-btn:#2A0A05; --tab-on:#F5A03A; --lattice:#E8C06A;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.45;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bar);z-index:20}
+button{font:inherit;color:inherit}
+.in{max-width:560px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+:focus-visible{outline:3px solid var(--saffron);outline-offset:2px}
+
+/* top bar */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:15;background:var(--bar);color:var(--bar-fg);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M12 0L24 12L12 24L0 12Z' fill='none' stroke='%23E8C06A' stroke-opacity='.22'/%3E%3C/svg%3E")}
+.top .in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;padding-block:8px}
+.brand{display:flex;flex-direction:column;min-width:0}
+.brand b{font-family:var(--f-display);font-weight:400;font-size:24px;line-height:1.15}
+.brand span{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--lattice);opacity:.95}
+.lang{min-width:48px;min-height:40px;padding:0 12px;border:1px solid var(--lattice);border-radius:999px;background:transparent;color:var(--bar-fg);font-weight:600;cursor:pointer}
+
+main .in{padding-block:16px 120px}
+section+section{margin-top:28px}
+h2{font-family:var(--f-display);font-weight:400;font-size:22px;line-height:1.2;margin:0 0 4px;text-wrap:balance}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-text);font-weight:600}
+.sub{color:var(--muted);font-size:14px;margin:0 0 12px}
+
+/* hero */
+.hero{position:relative;display:flex;align-items:flex-end;aspect-ratio:4/5;margin-top:10px;border-radius:999px 999px 18px 18px;overflow:hidden;color:var(--bar-fg);border:2px solid var(--lattice);outline:1px solid var(--line);outline-offset:6px;background:var(--hero1)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(10,15,40,0) 48%,rgba(10,15,40,.92) 100%)}
+.hero .txt{position:relative;z-index:2;width:100%;padding:0 22px 22px}
+.hero .eyebrow{color:#F0CE86}
+.big{font-family:var(--f-display);font-size:64px;line-height:1;margin:4px 0 2px}
+.hero p{margin:0 0 10px;font-size:15px}
+.chip{display:inline-block;padding:4px 12px;border:1px solid #F0CE86;border-radius:999px;font-size:13px;font-weight:600;color:#FBEFD6}
+
+/* cards */
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.frame::after{content:"";position:absolute;inset:4px;border:1px solid var(--line);border-radius:8px;opacity:.55;pointer-events:none}
+.today{margin-top:16px}
+.today .ttl{font-family:var(--f-display);font-size:20px;line-height:1.3;margin:4px 0 2px}
+.today .alt{color:var(--muted);font-size:14px;margin:0}
+.glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:14px;padding-top:12px;border-top:1px solid var(--line-soft)}
+.glance button{background:none;border:0;padding:4px 8px;text-align:left;cursor:pointer;min-height:56px}
+.glance button+button{border-left:1px solid var(--line-soft)}
+.glance b{display:block;font-family:var(--f-display);font-weight:400;font-size:24px;line-height:1.2;font-variant-numeric:tabular-nums}
+.glance span{font-size:12px;color:var(--muted);letter-spacing:.04em}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border:0;border-radius:10px;background:var(--btn);color:var(--on-btn);font-weight:700;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn.sm{min-height:44px;padding:0 14px;font-size:15px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+
+/* events */
+.ev{display:flex;gap:14px;padding:14px 16px;margin-bottom:12px}
+.ev.past{opacity:.62}
+.ev.now{border-color:var(--vermilion);border-width:2px}
+.dt{flex:none;width:58px;text-align:center;padding-right:12px;border-right:1px solid var(--line);font-variant-numeric:tabular-nums}
+.dt b{display:block;font-family:var(--f-display);font-weight:400;font-size:30px;line-height:1}
+.dt span{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--gold-text);font-weight:600}
+.dt i{display:block;font-style:normal;font-size:12px;color:var(--muted)}
+.ev .body{min-width:0;flex:1}
+.ev h3{margin:0;font-family:var(--f-display);font-weight:400;font-size:18px;line-height:1.3}
+.ev .alt{margin:2px 0 0;font-size:14px;color:var(--muted)}
+.ev .sp{margin:6px 0 0;font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:12px;font-weight:600;padding:2px 10px;border-radius:999px;border:1px solid var(--line);color:var(--gold-text)}
+.tag.hot{background:var(--vermilion);border-color:var(--vermilion);color:#fff}
+.tag.next{background:var(--saffron);border-color:var(--saffron);color:var(--ink-on)}
+:root[data-theme="dark"] .tag.hot{color:#240A06}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .tag.hot{color:#240A06}}
+
+/* yatra */
+.banner{position:relative;margin-top:16px;border-radius:14px;overflow:hidden;min-height:150px;display:flex;align-items:flex-end;color:#FBEFD6}
+.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.banner::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,15,40,.15),rgba(10,15,40,.82));z-index:1}
+.banner div{position:relative;z-index:2;padding:14px 16px}
+.banner h2{color:#FBEFD6}
+.banner .eyebrow{color:#F0CE86}
+.count{display:flex;align-items:baseline;gap:8px;font-family:var(--f-display)}
+.count b{font-size:52px;font-weight:400;line-height:1;font-variant-numeric:tabular-nums}
+.count span{font-size:20px;color:var(--muted)}
+.bar{height:10px;border-radius:99px;background:var(--track);overflow:hidden;margin:10px 0 6px}
+.bar i{display:block;height:100%;background:var(--saffron);border-radius:99px}
+.split{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.split b{color:var(--fg);font-variant-numeric:tabular-nums}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+.seg button{min-height:48px;border:1px solid var(--line);border-radius:10px;background:transparent;cursor:pointer;font-weight:600;padding:6px 10px}
+.seg button[aria-pressed=true]{background:var(--saffron);border-color:var(--saffron);color:var(--ink-on)}
+label.fld{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}
+input[type=date],input[type=number],input[type=time],input[type=text]{width:100%;min-height:48px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);font:inherit}
+.dots{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:7px}
+.dots i{aspect-ratio:1;border-radius:50%;border:1.5px solid var(--line);display:block}
+.dots i.t{background:var(--saffron);border-color:var(--saffron)}
+.dots i.g{background:var(--vermilion);border-color:var(--vermilion)}
+.dots i.ge{border-color:var(--vermilion);border-style:dashed}
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:13px;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--saffron)}
+.legend i.g{background:var(--vermilion)}
+.log{list-style:none;margin:0;padding:0}
+.log li{display:flex;align-items:center;gap:12px;min-height:52px;border-bottom:1px solid var(--line-soft)}
+.log .n{width:40px;font-family:var(--f-display);font-size:18px;color:var(--gold-text);font-variant-numeric:tabular-nums}
+.log .w{flex:1;min-width:0}
+.log small{display:block;color:var(--muted)}
+.x{flex:none;width:44px;height:44px;border:0;background:none;color:var(--muted);font-size:22px;cursor:pointer}
+
+/* kriya */
+.step{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:16px}
+.step button{width:48px;height:48px;border:1px solid var(--line);border-radius:50%;background:var(--surface);font-size:22px;cursor:pointer}
+.step button[disabled]{opacity:.35;cursor:not-allowed}
+.step div{text-align:center}
+.step b{display:block;font-family:var(--f-display);font-weight:400;font-size:20px}
+.step a{font-size:13px;color:var(--gold-text);background:none;border:0;cursor:pointer;text-decoration:underline;min-height:28px}
+.prog{display:flex;align-items:center;gap:16px;margin-top:14px}
+.ring{flex:none;position:relative;width:76px;height:76px}
+.ring svg{width:76px;height:76px;transform:rotate(-90deg)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--f-display);font-weight:400;font-size:20px;font-variant-numeric:tabular-nums}
+.prog p{margin:0;font-size:14px;color:var(--muted)}
+.prog p b{color:var(--fg)}
+.note{margin:10px 0 0;padding:8px 12px;border-left:3px solid var(--saffron);background:var(--bg);font-size:14px}
+.row{display:flex;align-items:center;gap:14px;width:100%;min-height:54px;padding:6px 0;background:none;border:0;border-bottom:1px solid var(--line-soft);text-align:left;cursor:pointer}
+.row:last-child{border-bottom:0}
+.box{flex:none;width:28px;height:28px;border:2px solid var(--gold);border-radius:8px;display:grid;place-items:center}
+.box svg{width:18px;height:18px;stroke:var(--ink-on);fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:0}
+.row[aria-checked=true] .box{background:var(--saffron);border-color:var(--saffron)}
+.row[aria-checked=true] .box svg{opacity:1}
+.row .lbl{flex:1;min-width:0}
+.row .lbl small{display:block;color:var(--muted);font-size:13px}
+.jaap-n{font-family:var(--f-display);font-size:40px;line-height:1.1;font-variant-numeric:tabular-nums}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chips button{min-height:48px;min-width:64px;padding:0 16px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-weight:700;cursor:pointer}
+.add{display:flex;gap:8px}
+.add input{flex:1;min-width:0}
+.foot{margin-top:28px;font-size:13px;color:var(--muted)}
+
+/* darshan */
+.darshan{display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:8px}
+.idolwrap{position:relative;width:min(76%,300px);margin:12px 0 18px;padding:8px;border-radius:999px 999px 14px 14px;background:linear-gradient(180deg,var(--lattice),var(--gold));box-shadow:0 14px 34px -10px var(--glow)}
+.idolwrap::before{content:"";position:absolute;inset:-9px;border:1px solid var(--line);border-radius:999px 999px 22px 22px;pointer-events:none}
+.idolwrap img{display:block;width:100%;aspect-ratio:640/962;object-fit:cover;border-radius:999px 999px 8px 8px}
+.hd{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.hd .sub{margin:0}
+.thumb{flex:none;width:46px;aspect-ratio:3/4;object-fit:cover;object-position:50% 22%;border-radius:999px 999px 6px 6px;border:1.5px solid var(--gold)}
+
+.cvsum+.cvsum{margin-top:12px;padding-top:12px;border-top:1px solid var(--line-soft)}
+
+.al2{display:grid;grid-template-columns:132px minmax(0,1fr);gap:10px;margin-top:6px}
+textarea{width:100%;margin-top:12px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);font:inherit;font-size:14px;resize:none}
+
+.dots button{display:block;width:100%;aspect-ratio:1;padding:0;border-radius:50%;border:1.5px solid var(--saffron);background:var(--saffron);cursor:pointer}
+.dots button.g{background:var(--vermilion);border-color:var(--vermilion)}
+.dots button.sel{outline:3px solid var(--fg);outline-offset:2px}
+.lw{display:block;background:none;border:0;padding:0;text-align:left;font:inherit;color:inherit;cursor:pointer;min-height:52px}
+.ph{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.ph b{font-family:var(--f-display);font-weight:400;font-size:20px}
+.tag.no{border-color:var(--vermilion);color:var(--vermilion)}
+.row .tag{flex:none}
+
+/* tabs */
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:15;background:var(--surface);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+.tabs .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding-block:0}
+.tabs button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:62px;background:none;border:0;border-top:3px solid transparent;color:var(--muted);font-size:12px;font-weight:600;cursor:pointer}
+.tabs button[aria-current=page]{color:var(--tab-on);border-top-color:var(--saffron)}
+.tabs svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:30;max-width:calc(100% - 32px);padding:10px 16px;border-radius:10px;background:var(--fg);color:var(--bg);font-size:14px;font-weight:600}
+@media (prefers-reduced-motion:no-preference){.bar i{transition:width .4s}.ring circle.v{transition:stroke-dashoffset .4s}}
+@media (max-width:360px){.big{font-size:60px}.dt{width:50px}}
+</style>
+
+<header class="top"><div class="in">
+  <div class="brand"><b>नव्वाणुं यात्रा</b><span id="sub">Navanu Yatra · Palitana 2027</span></div>
+  <button class="lang" id="lang" data-act="lang" aria-label="Language">हिं</button>
+</div></header>
+<main><div class="in" id="view"></div></main>
+<nav class="tabs" aria-label="Sections"><div class="in" id="tabs"></div></nav>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+"use strict";
+const $=s=>document.querySelector(s);
+const pad=n=>String(n).padStart(2,"0");
+const iso=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const parse=s=>{const a=s.split("-").map(Number);return new Date(a[0],a[1]-1,a[2])};
+const todayIso=()=>iso(new Date());
+const shift=(s,n)=>{const d=parse(s);d.setDate(d.getDate()+n);return iso(d)};
+const between=(a,b)=>Math.round((parse(b)-parse(a))/864e5);
+const nf=n=>Number(n).toLocaleString("en-IN");
+const KEY="navanu-yatra-v1", START="2027-01-16", END="2027-02-22";
+
+/* ---------- data from the brochure ---------- */
+const EV=[
+ {d:"2027-01-15",hi:`गुरुभगवंतों का प्रवेश`,en:`Arrival of the Gurubhagvants`,g:"y"},
+ {d:"2027-01-16",hi:`नव्वाणुं यात्रा प्रारंभ`,en:`Navanu Yatra begins`,g:"y",tag:"start"},
+ {d:"2027-01-22",hi:`देढ़ गाऊ यात्रा`,en:`Ded gau yatra`,g:"y",tag:"gau"},
+ {d:"2027-01-24",hi:`दादा के दरबार में स्नात्र पूजा`,en:`Snatra puja at Dada’s darbar`,g:"y",tag:"puja"},
+ {d:"2027-01-26",hi:`श्री पुंडरीक स्वामी के सम्मुख स्नात्र पूजा`,en:`Snatra puja before Shri Pundarik Swami`,g:"y",tag:"puja"},
+ {d:"2027-01-28",hi:`श्री रायण पगला के सम्मुख स्नात्र पूजा`,en:`Snatra puja before Shri Rayan Pagla`,g:"y",tag:"puja"},
+ {d:"2027-01-29",hi:`आयंबिल से यात्रा`,en:`Yatra with ayambil`,g:"y",tag:"ayambil"},
+ {d:"2027-01-31",hi:`गिरि पूजन एवं श्री शांतिनाथ जिनालय में स्नात्र पूजा`,en:`Giri pujan and snatra puja at Shri Shantinath Jinalaya`,g:"y",tag:"puja"},
+ {d:"2027-02-03",hi:`तीन गाऊ यात्रा`,en:`Teen gau yatra`,g:"y",tag:"gau"},
+ {d:"2027-02-08",hi:`श्री जय तलेटी स्नात्र पूजा एवं १८ प्रकारी पूजा`,en:`Snatra puja at Jay Taleti and 18 prakari puja`,g:"y",tag:"puja"},
+ {d:"2027-02-14",hi:`६ गाऊ यात्रा`,en:`6 gau yatra`,g:"y",tag:"gau"},
+ {d:"2027-02-18",n:1,hi:`पालीताणा से संघ प्रयाण, रोहिशाला`,en:`Sangh leaves Palitana for Rohishala`,sh:`१०८ गिरि शिला पूजन`,se:`108 giri shila pujan`,g:"s"},
+ {d:"2027-02-19",n:2,hi:`हस्तगिरि तीर्थ`,en:`Hastagiri Tirth`,sh:`हस्तगिरि पहाड़ यात्रा, ध्वजारोहण`,se:`Hastagiri hill yatra and dhwajarohan`,g:"s"},
+ {d:"2027-02-20",n:3,hi:`सिद्धवड तीर्थ`,en:`Siddhavad Tirth`,sh:`सिद्धवड की छांव में अनंत सिद्धों की भाव स्पर्शना, गिरि वधामणा`,se:`Bhav sparshana of the infinite Siddhas beneath Siddhavad, giri vadhamana`,g:"s"},
+ {d:"2027-02-21",n:4,hi:`पालीताणा नगर भव्य प्रवेश`,en:`Grand entry into Palitana`,sh:`संघपति बहुमान`,se:`Sanghpati bahumaan`,g:"s"},
+ {d:"2027-02-22",n:5,hi:`सिद्धाचलगिरि यात्रा, संघमाला`,en:`Siddhachalgiri yatra and sanghmala`,sh:`दादा के शिखर पर ध्वजारोहण`,se:`Dhwajarohan on Dada’s shikhar`,g:"s"}
+];
+const DAYHI=["","प्रथम दिन","द्वितीय दिन","तृतीय दिन","चतुर्थ दिन","पंचम दिन"];
+const TAGS={start:["Begins","प्रारंभ"],gau:["Gau yatra","गाऊ यात्रा"],puja:["Puja","पूजा"],ayambil:["Ayambil","आयंबिल"]};
+const CV=[["cv_taleti","Giriraj Taleti","गिरिराज तलेटी"],["cv_shantinath","Shri Shantinath Jinalaya","श्री शांतिनाथ जिनालय"],["cv_rayan","Shri Rayan Pagla","श्री रायण पगला"],["cv_pundarik","Shri Pundarik Swami","श्री पुंडरीक स्वामी"],["cv_adinath","Shri Adinath Bhagwan’s Jinalaya","श्री आदिनाथ भगवान का जिनालय"]];
+const KR=[["pr_m","Morning pratikraman","प्रातः प्रतिक्रमण"],["pr_e","Evening pratikraman","सायं प्रतिक्रमण"],["logassa","Logassa kayotsarg","लोगस्स कायोत्सर्ग"],["puja","Ashtaprakari or giri puja","अष्टप्रकारी या गिरि पूजा"],["snatra","Snatra","स्नात्र"]];
+const VW=[["v_ekasana","Ekasana","एकासना"],["v_chauvihar","Chauvihar or chhath","चौविहार या छठ"],["v_sachitta","Sachitta tyag","सचित्त त्याग"],["v_brahma","Brahmacharya","ब्रह्मचर्य"],["v_bhumi","Bhumi santhara","भूमि संथारा"],["v_vivek","Vivek in food and water","भोजन-पानी में विवेक"]];
+const KKEYS=KR.map(x=>x[0]);
+const VKEYS=VW.map(x=>x[0]);
+const JGOAL=100000, TALETI=99, GHETI=9;
+
+/* ---------- state ---------- */
+let S={lang:"en",climbs:[],days:{},u:0}, ref=null, synced=false, tab="home", sel=todayIso(), route="taleti", cvSel=[true,true,true,true,true], openId=null, saveTimer=0, toastTimer=0;
+function norm(o){return Object.assign({lang:"en",climbs:[],days:{},u:0},o&&typeof o==="object"?o:{})}
+try{const r=localStorage.getItem(KEY);if(r)S=norm(JSON.parse(r))}catch(e){}
+function save(){
+  S.u=Date.now();
+  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+  clearTimeout(saveTimer);
+  saveTimer=setTimeout(()=>{if(ref){try{Promise.resolve(ref.set(JSON.parse(JSON.stringify(S)))).catch(()=>{})}catch(e){}}},600);
+}
+const L=(en,hi)=>S.lang==="hi"?hi:en;
+const fmt=(s,o)=>new Intl.DateTimeFormat(S.lang==="hi"?"hi-IN":"en-IN",o).format(parse(s));
+const dayOf=s=>(S.days[s]=S.days[s]||{k:{},jaap:0,jl:[]});
+function toast(t){const el=$("#toast");el.textContent=t;el.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>{el.hidden=true},1800)}
+
+/* ---------- derived ---------- */
+const sortedClimbs=()=>S.climbs.slice().sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:a.ts-b.ts);
+const cnt=r=>S.climbs.filter(c=>c.route===r).length;
+const dayClimbs=s=>S.climbs.filter(c=>c.d===s).sort((a,b)=>a.ts-b.ts);
+const cvDone=c=>c.route==="taleti"?(c.cv||[1,1,1,1,1]).filter(Boolean).length:0;
+const cvTotal=()=>S.climbs.reduce((a,c)=>a+cvDone(c),0);
+const kTotal=s=>KKEYS.length;
+const kCount=s=>{const k=(S.days[s]||{}).k||{};return KKEYS.filter(x=>k[x]).length};
+const vCount=s=>{const k=(S.days[s]||{}).k||{};return VKEYS.filter(x=>k[x]).length};
+const jaapTotal=()=>Object.keys(S.days).reduce((a,s)=>a+(S.days[s].jaap||0),0);
+const active=s=>kCount(s)>0||dayClimbs(s).length>0;
+function streak(){let d=todayIso(),n=0;if(!active(d))d=shift(d,-1);while(active(d)&&n<400){n++;d=shift(d,-1)}return n}
+function phase(){const t=todayIso();if(t<START)return{m:"before",n:between(t,START)};if(t<=END)return{m:"during",n:between(START,t)+1};return{m:"after",n:0}}
+function nextEv(){const t=todayIso();return EV.find(e=>e.d>=t)||null}
+const rel=d=>{const n=between(todayIso(),d);return n===0?L("Today","आज"):n===1?L("Tomorrow","कल"):n>0?L("in "+n+" days",n+" दिन में"):""};
+
+/* ---------- pieces ---------- */
+const CHECK='<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const ICON={
+ home:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg>',
+ yatra:'<svg viewBox="0 0 24 24"><path d="M2.5 20h19M4.5 20l5.5-10 3.5 6 2-3 4 7"/><path d="M10 10V5l3 1.5L10 8"/></svg>',
+ kriya:'<svg viewBox="0 0 24 24"><path d="M9.5 6h11M9.5 12h11M9.5 18h11M3.5 6l1.2 1.2L7 4.8M3.5 12l1.2 1.2L7 10.8M3.5 18l1.2 1.2L7 16.8"/></svg>',
+ plan:'<svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>'
+};
+function checkRow(key,en,hi,on,act){
+  const main=S.lang==="hi"?hi:en, alt=S.lang==="hi"?en:hi;
+  return `<button class="row" role="checkbox" aria-checked="${on?"true":"false"}" data-act="${act||"tog:"+key}"><span class="box">${CHECK}</span><span class="lbl">${main}<small>${alt}</small></span></button>`;
+}
+function ring(done,total){
+  const r=32,c=2*Math.PI*r,off=c*(1-(total?done/total:0));
+  return `<div class="ring"><svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="${r}" fill="none" stroke="var(--track)" stroke-width="7"/><circle class="v" cx="38" cy="38" r="${r}" fill="none" stroke="var(--saffron)" stroke-width="7" stroke-linecap="round" stroke-dasharray="${c.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}"/></svg><b>${done}/${total}</b></div>`;
+}
+function evCard(e,nextDate){
+  const t=todayIso(), past=e.d<t, now=e.d===t, isNext=!past&&!now&&e.d===nextDate;
+  const main=S.lang==="hi"?e.hi:e.en, alt=S.lang==="hi"?e.en:e.hi;
+  const sp=e.sh?`<p class="sp">${S.lang==="hi"?e.sh:e.se}</p>`:"";
+  const tags=[];
+  if(now)tags.push(`<span class="tag hot">${L("Today","आज")}</span>`);
+  else if(isNext)tags.push(`<span class="tag next">${L("Next","अगला")}</span>`);
+  else if(past)tags.push(`<span class="tag">${L("Done","संपन्न")}</span>`);
+  if(e.tag&&TAGS[e.tag])tags.push(`<span class="tag">${L(TAGS[e.tag][0],TAGS[e.tag][1])}</span>`);
+  if(e.n)tags.push(`<span class="tag">${L("Day "+e.n,DAYHI[e.n])}</span>`);
+  return `<article class="card frame ev${past?" past":""}${now?" now":""}"><div class="dt"><b>${parse(e.d).getDate()}</b><span>${fmt(e.d,{month:"short"})}</span><i>${fmt(e.d,{weekday:"short"})}</i></div><div class="body"><h3>${main}</h3><p class="alt">${alt}</p>${sp}<div class="tags">${tags.join("")}</div></div></article>`;
+}
+
+const PRE=[["Wake for climb","चढ़ाई के लिए उठें","04:30"],["Morning pratikraman","प्रातः प्रतिक्रमण","06:00"],["Evening pratikraman","सायं प्रतिक्रमण","18:30"],["Navkar jaap","नवकार जाप","21:00"]];
+let alTime="04:30", alLabel="", alDaily=true;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const t12=t=>{const a=t.split(":").map(Number),h=a[0]%12||12;return h+":"+pad(a[1])+" "+(a[0]<12?"AM":"PM")};
+function alarmText(){const al=S.alarms||[];return al.length?"Please set these alarms on my phone clock:\n"+al.map(x=>"- "+t12(x.time)+", \""+x.label+"\", "+(x.daily?"every day":"once")).join("\n"):""}
+function alarmSection(){
+  const al=S.alarms||[];
+  const list=al.map(x=>`<li><div class="w">${t12(x.time)} · ${esc(x.label)}<small>${x.daily?L("Every day","हर दिन"):L("Once","एक बार")}</small></div><button class="x" aria-label="${L("Remove alarm","अलार्म हटाएँ")}" data-act="aldel:${x.id}">×</button></li>`).join("");
+  return `<section><h2>${L("Alarms","अलार्म")}</h2><p class="sub">${L("Plan your alarm times here. A web page can’t set your phone’s clock, so copy the request below and send it to Claude in the chat. Claude then sets them on your phone.","अलार्म का समय यहाँ तय करें। वेब पेज फ़ोन की घड़ी नहीं बदल सकता, इसलिए नीचे का अनुरोध कॉपी करके Claude को चैट में भेजें। Claude उन्हें आपके फ़ोन में सेट करेगा।")}</p>
+  <div class="card"><div class="chips" style="margin-top:0">${PRE.map((x,i)=>`<button data-act="apre:${i}">${S.lang==="hi"?x[1]:x[0]}</button>`).join("")}</div>
+    <div class="al2"><div><label class="fld" for="alt">${L("Time","समय")}</label><input type="time" id="alt" value="${alTime}"></div><div><label class="fld" for="all">${L("Label","नाम")}</label><input type="text" id="all" maxlength="40" value="${esc(alLabel)}" placeholder="${L("e.g. Wake for climb","जैसे चढ़ाई के लिए उठें")}"></div></div>
+    ${checkRow("aldaily","Repeat every day","हर दिन दोहराएँ",alDaily,"aldaily")}
+    <div class="actions"><button class="btn" data-act="aladd">${L("Add alarm","अलार्म जोड़ें")}</button></div></div>
+  ${al.length?`<ul class="log" style="margin-top:12px">${list}</ul><textarea id="alreq" readonly rows="${al.length+2}" aria-label="${L("Request for Claude","Claude के लिए अनुरोध")}">${esc(alarmText())}</textarea><div class="actions"><button class="btn" data-act="alcopy">${L("Copy request for Claude","Claude के लिए अनुरोध कॉपी करें")}</button></div>`:""}</section>`;
+}
+
+function climbPanel(){
+  const all=sortedClimbs(), c=all.find(x=>x.id===openId);
+  if(!c)return "";
+  const n=all.indexOf(c)+1, tal=c.route==="taleti", cv=c.cv||[1,1,1,1,1];
+  const head=`<div class="ph"><div><div class="eyebrow">${L("Climb","चढ़ाई")} ${n} · ${tal?L("Taleti to Giriraj","तलेटी से गिरिराज"):L("Gheti Pag","गेटी पग")}</div><b>${fmt(c.d,{weekday:"long",day:"numeric",month:"long"})}</b></div><button class="x" data-act="close" aria-label="${L("Close","बंद करें")}">×</button></div>`;
+  if(!tal)return `<section id="cvdet"><div class="card frame">${head}<p class="sub" style="margin:8px 0 0">${L("Chaityavandan is recorded only for Taleti to Giriraj climbs.","चैत्यवंदन केवल तलेटी से गिरिराज की चढ़ाई में दर्ज होता है।")}</p></div></section>`;
+  const rows=CV.map((x,i)=>{
+    const on=!!cv[i], main=S.lang==="hi"?x[2]:x[1], alt=S.lang==="hi"?x[1]:x[2];
+    return `<button class="row" role="checkbox" aria-checked="${on}" data-act="cvt:${c.id}:${i}"><span class="box">${CHECK}</span><span class="lbl">${main}<small>${alt}</small></span><span class="tag${on?" next":" no"}">${on?L("Done","पूर्ण"):L("Not done","शेष")}</span></button>`;
+  }).join("");
+  return `<section id="cvdet"><div class="card frame">${head}<p class="sub" style="margin:6px 0 4px"><b>${cvDone(c)} ${L("of","में से")} 5</b> ${L("chaityavandan done. Tap a stop to change it.","चैत्यवंदन पूर्ण। बदलने के लिए स्थान पर टैप करें।")}</p>${rows}</div></section>`;
+}
+
+/* ---------- views ---------- */
+const VIEWS={
+home(){
+  const ph=phase(), t=todayIso(), ne=nextEv();
+  const todays=EV.filter(e=>e.d===t);
+  let big,label;
+  if(ph.m==="before"){big=ph.n;label=L("days until the Navanu Yatra begins","दिन शेष, नव्वाणुं यात्रा प्रारंभ में")}
+  else if(ph.m==="during"){big=ph.n;label=L("days since the yatra began on 16 Jan","दिन, 16 जनवरी से यात्रा जारी")}
+  else{big="जय";label=L("The yatra programme is complete","यात्रा कार्यक्रम संपन्न")}
+  const head=todays.length?todays[0]:ne;
+  const headTxt=head?(S.lang==="hi"?head.hi:head.en):"";
+  const headAlt=head?(S.lang==="hi"?head.en:head.hi):"";
+  const headWhen=head?(head.d===t?L("Today","आज"):fmt(head.d,{weekday:"long",day:"numeric",month:"long"})+" · "+rel(head.d)):"";
+  const upcoming=EV.filter(e=>e.d>=t).slice(0,3);
+  return `
+  <div class="hero">
+    <img src="idol.jpg" alt="Idol at a Palitana temple with a gold crown, silver ornaments and red flower garlands" width="640" height="962" fetchpriority="high">
+    <div class="txt"><div class="eyebrow">${L("Shatrunjaya · Palitana","शत्रुंजय · पालीताणा")}</div><div class="big">${big}</div><p>${label}</p><span class="chip">${fmt(START,{weekday:"short",day:"numeric",month:"short",year:"numeric"})}</span></div>
+  </div>
+  <div class="card frame today">
+    <div class="eyebrow">${todays.length?L("On today","आज का कार्यक्रम"):L("Next on the programme","अगला कार्यक्रम")}</div>
+    ${head?`<p class="ttl">${headTxt}</p><p class="alt">${headAlt}</p><p class="alt" style="margin-top:6px;color:var(--gold-text);font-weight:600">${headWhen}</p>`:`<p class="ttl">${L("All events complete","सभी कार्यक्रम संपन्न")}</p>`}
+    <div class="glance">
+      <button data-act="tab:yatra"><b>${S.climbs.length}/108</b><span>${L("Climbs","चढ़ाई")}</span></button>
+      <button data-act="tab:kriya"><b>${nf(jaapTotal())}</b><span>${L("Navkar jaap","नवकार जाप")}</span></button>
+      <button data-act="tab:kriya"><b>${streak()}</b><span>${L("Day streak","दिन लगातार")}</span></button>
+    </div>
+    <div class="actions"><button class="btn" data-act="tab:yatra">${L("Log a climb","चढ़ाई दर्ज करें")}</button><button class="btn ghost" data-act="tab:kriya">${L("Today’s kriya","आज की क्रिया")}</button></div>
+  </div>
+  <section><h2>${L("Coming up","आगामी")}</h2><p class="sub">${L("From the yatra brochure","यात्रा पुस्तिका के अनुसार")}</p>
+    ${upcoming.length?upcoming.map(e=>evCard(e,ne&&ne.d)).join(""):`<p class="sub">${L("Nothing further on the programme.","कार्यक्रम में और कुछ शेष नहीं।")}</p>`}
+    <button class="btn ghost sm" data-act="tab:plan">${L("Full programme","पूरा कार्यक्रम")}</button>
+  </section>
+  <p class="foot">${L("Dates are from the Navanu Yatra brochure, event managed by Labdhi Parivar. Practice varies by gachh and guru, so follow your own maharaj’s guidance.","तिथियाँ नव्वाणुं यात्रा पुस्तिका से हैं, आयोजन लब्धि परिवार द्वारा। मर्यादा गच्छ और गुरु अनुसार भिन्न हो सकती है, अपने गुरु भगवंत की आज्ञा मानें।")}</p>`;
+},
+yatra(){
+  const t=cnt("taleti"), g=cnt("gheti"), total=t+g, pct=Math.round(total/108*100);
+  const list=sortedClimbs(), rn=route==="taleti"?t:g, full=route==="taleti"?rn>=TALETI:rn>=GHETI;
+  let dots="";
+  const tl=list.filter(c=>c.route==="taleti"), gl=list.filter(c=>c.route==="gheti");
+  const dot=(c,cls)=>`<button class="${cls}${openId===c.id?" sel":""}" data-act="open:${c.id}" aria-label="${L("Climb","चढ़ाई")} ${list.indexOf(c)+1}"></button>`;
+  for(let i=0;i<TALETI;i++)dots+=tl[i]?dot(tl[i],"t"):`<i></i>`;
+  for(let i=0;i<GHETI;i++)dots+=gl[i]?dot(gl[i],"g"):`<i class="ge"></i>`;
+  const log=list.slice().reverse().map((c,i)=>{const n=list.length-i;return `<li><span class="n">${n}</span><button class="w lw" data-act="open:${c.id}">${fmt(c.d,{weekday:"short",day:"numeric",month:"short"})}<small>${c.route==="taleti"?L("Taleti to Giriraj","तलेटी से गिरिराज"):L("Gheti Pag","गेटी पग")} ${c.route==="taleti"?" · "+cvDone(c)+"/5 "+L("chaityavandan","चैत्यवंदन"):""}</small></button><button class="x" aria-label="${L("Remove climb","चढ़ाई हटाएँ")}" data-act="del:${c.id}">×</button></li>`}).join("");
+  return `
+  <div class="banner"><img src="hill.jpg" alt="Shatrunjaya hill crowded with sandstone temples under a clear blue sky"><div><div class="eyebrow">${L("108 climbs","१०८ यात्राएँ")}</div><h2>${L("Giriraj yatra","गिरिराज यात्रा")}</h2></div></div>
+  <div class="card frame" style="margin-top:16px">
+    <div class="count"><b>${total}</b><span>/ 108</span></div>
+    <div class="bar" role="progressbar" aria-valuenow="${total}" aria-valuemin="0" aria-valuemax="108"><i style="width:${pct}%"></i></div>
+    <div class="split"><span>${L("Taleti to Giriraj","तलेटी से गिरिराज")} <b>${t}/99</b></span><span>${L("Gheti Pag","गेटी पग")} <b>${g}/9</b></span><span>${L("Chaityavandan","चैत्यवंदन")} <b>${cvTotal()}</b></span></div>
+  </div>
+  <section><h2>${L("Log a climb","चढ़ाई दर्ज करें")}</h2>
+    <div class="card">
+      <div class="seg" role="group" aria-label="${L("Route","मार्ग")}">
+        <button data-act="route:taleti" aria-pressed="${route==="taleti"}">${L("Taleti","तलेटी")}<br><small>${t}/99</small></button>
+        <button data-act="route:gheti" aria-pressed="${route==="gheti"}">${L("Gheti Pag","गेटी पग")}<br><small>${g}/9</small></button>
+      </div>
+      <label class="fld" for="ld">${L("Date","तारीख")}</label>
+      <input type="date" id="ld" value="${todayIso()}">
+      ${route==="taleti"?`<div style="margin-top:14px"><div class="eyebrow">${L("Chaityavandan on this climb","इस चढ़ाई में चैत्यवंदन")} · ${cvSel.filter(Boolean).length}/5</div>${CV.map((x,i)=>checkRow("cvs"+i,x[1],x[2],cvSel[i],"cvs:"+i)).join("")}</div>`:`<p class="sub" style="margin:12px 0 0">${L("Chaityavandan applies to Taleti to Giriraj climbs.","चैत्यवंदन तलेटी से गिरिराज की चढ़ाई के लिए है।")}</p>`}
+      <div class="actions"><button class="btn" data-act="climb" ${full?"disabled":""}>${full?L("Route complete","मार्ग पूर्ण"):L("Add climb","चढ़ाई जोड़ें")}</button></div>
+    </div>
+  </section>
+  <section><h2>${L("Progress","प्रगति")}</h2>
+    <div class="card"><div class="dots">${dots}</div>
+    <div class="legend"><span><i></i>${L("Taleti, 99","तलेटी, ९९")}</span><span><i class="g"></i>${L("Gheti Pag, 9","गेटी पग, ९")}</span></div></div>
+  </section>
+  ${climbPanel()}
+  <section><h2>${L("Climb log","चढ़ाई सूची")}</h2>
+    ${list.length?`<ul class="log">${log}</ul>`:`<p class="sub">${L("Your climbs will appear here, newest first.","आपकी चढ़ाइयाँ यहाँ दिखेंगी, नई सबसे ऊपर।")}</p>`}
+  </section>`;
+},
+kriya(){
+  const t=todayIso(), d=(S.days[sel]||{k:{},jaap:0,jl:[]}), k=d.k||{}, kc=kCount(sel), vc=vCount(sel), dc=dayClimbs(sel), kt=kTotal(sel);
+  const ev=EV.filter(e=>e.d===sel)[0];
+  const jt=jaapTotal(), jp=Math.min(100,jt/JGOAL*100);
+  return `
+  <div class="step">
+    <button data-act="day:-1" aria-label="${L("Previous day","पिछला दिन")}">‹</button>
+    <div><b>${fmt(sel,{weekday:"long",day:"numeric",month:"long"})}</b>${sel!==t?`<a data-act="day:today" role="button" tabindex="0">${L("Back to today","आज पर लौटें")}</a>`:`<span class="eyebrow">${L("Today","आज")}</span>`}</div>
+    <button data-act="day:1" aria-label="${L("Next day","अगला दिन")}" ${sel>=t?"disabled":""}>›</button>
+  </div>
+  <div class="card frame" style="margin-top:14px">
+    <div class="prog">${ring(kc,kt)}<p><b>${kc} ${L("of","में से")} ${kt}</b> ${L("kriya done","क्रिया पूर्ण")}<br><b>${vc} ${L("of","में से")} ${VKEYS.length}</b> ${L("vows kept","नियम पालन")}<br>${L("Streak","लगातार")} <b>${streak()}</b> ${L("days","दिन")}</p></div>
+    ${ev?`<p class="note">${S.lang==="hi"?ev.hi:ev.en}</p>`:""}
+  </div>
+  <section><h2>${L("Daily kriya","दैनिक क्रिया")}</h2>
+    <div class="card">${KR.map(x=>checkRow(x[0],x[1],x[2],k[x[0]])).join("")}</div></section>
+  <section><h2>${L("Navkarwali jaap","नवकारवाली जाप")}</h2><p class="sub">${L("Goal: 1 lakh Navkar over the yatra","लक्ष्य: यात्रा में १ लाख नवकार")}</p>
+    <div class="card frame">
+      <div class="jaap-n">${nf(d.jaap||0)}</div><div class="sub" style="margin:0">${L("today","आज")}</div>
+      <div class="bar" role="progressbar" aria-valuenow="${jt}" aria-valuemin="0" aria-valuemax="${JGOAL}"><i style="width:${jp.toFixed(1)}%"></i></div>
+      <div class="split"><span>${L("Total","कुल")} <b>${nf(jt)}</b> / ${nf(JGOAL)}</span></div>
+      <div class="chips"><button data-act="jaap:27">+27</button><button data-act="jaap:54">+54</button><button data-act="jaap:108">+108</button><button data-act="jundo" ${(d.jl||[]).length?"":"disabled"}>${L("Undo","वापस")}</button></div>
+      <div class="add"><input type="number" id="jc" inputmode="numeric" min="1" max="100000" placeholder="${L("Other count","अन्य संख्या")}" aria-label="${L("Other count","अन्य संख्या")}"><button class="btn sm" data-act="jcustom">${L("Add","जोड़ें")}</button></div>
+    </div></section>
+  <section><h2>${L("Vows and conduct","नियम और आचरण")}</h2>
+    <div class="card">${VW.map(x=>checkRow(x[0],x[1],x[2],k[x[0]])).join("")}</div></section>
+  ${alarmSection()}
+  <p class="foot">${synced?L("Saved to your account.","आपके खाते में सुरक्षित।"):L("Saved on this device.","इस डिवाइस पर सुरक्षित।")}</p>`;
+},
+plan(){
+  const ne=nextEv(), nd=ne&&ne.d;
+  const y=EV.filter(e=>e.g==="y"), s=EV.filter(e=>e.g==="s");
+  return `
+  <div class="banner"><img src="hill.jpg" alt="Palitana temple city on Shatrunjaya hill"><div><div class="eyebrow">${L("15 Jan to 22 Feb 2027","१५ जनवरी से २२ फरवरी २०२७")}</div><h2>${L("Programme","कार्यक्रम")}</h2></div></div>
+  <section><h2>${L("Navanu Yatra","नव्वाणुं यात्रा")}</h2><p class="sub">${L("Kundan 99 yatra, 15 Jan to 14 Feb","कुंदन ९९ यात्रा, १५ जनवरी से १४ फरवरी")}</p>${y.map(e=>evCard(e,nd)).join("")}</section>
+  <section><h2>${L("12 Gau Chhari Palak Sangh","१२ गाऊ छ’री पालक संघ")}</h2><p class="sub">${L("Five days, 18 to 22 Feb","पाँच दिन, १८ से २२ फरवरी")}</p>${s.map(e=>evCard(e,nd)).join("")}</section>
+  <p class="foot">${L("Event managed by Labdhi Parivar.","आयोजन: लब्धि परिवार।")}</p>`;
+}};
+const TABS=[["home","Today","आज"],["yatra","Yatra","यात्रा"],["kriya","Kriya","क्रिया"],["plan","Programme","कार्यक्रम"]];
+
+function render(){
+  document.documentElement.lang=S.lang==="hi"?"hi":"en";
+  $("#view").innerHTML=VIEWS[tab]();
+  $("#tabs").innerHTML=TABS.map(x=>`<button data-act="tab:${x[0]}" ${tab===x[0]?'aria-current="page"':""}>${ICON[x[0]]}<span>${L(x[1],x[2])}</span></button>`).join("");
+  $("#lang").textContent=S.lang==="hi"?"EN":"हिं";
+  $("#sub").textContent=S.lang==="hi"?"पालीताणा · २०२७":"Navanu Yatra · Palitana 2027";
+}
+
+/* ---------- actions ---------- */
+document.addEventListener("click",ev=>{
+  const el=ev.target.closest("[data-act]"); if(!el||el.disabled)return;
+  const [a,v,w]=el.getAttribute("data-act").split(":");
+  if(a==="tab"){tab=v;if(v==="kriya")sel=todayIso();render();window.scrollTo(0,0);return}
+  if(a==="lang"){S.lang=S.lang==="hi"?"en":"hi";save();render();return}
+  if(a==="route"){route=v;const keep=$("#ld")&&$("#ld").value;render();if(keep&&$("#ld"))$("#ld").value=keep;return}
+  if(a==="climb"){
+    const dv=($("#ld")&&$("#ld").value)||todayIso();
+    if(cnt(route)>=(route==="taleti"?TALETI:GHETI)){toast(L("This route is complete","यह मार्ग पूर्ण है"));return}
+    S.climbs.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,5),d:dv,route:route,ts:Date.now(),cv:route==="taleti"?cvSel.slice():null});cvSel=[true,true,true,true,true];
+    save();render();toast(L("Climb "+S.climbs.length+" of 108 added","१०८ में से "+S.climbs.length+" चढ़ाई जुड़ी"));return}
+  if(a==="open"){openId=openId===v?null:v;render();const el=$("#cvdet");if(el)el.scrollIntoView({block:"nearest"});return}
+  if(a==="close"){openId=null;render();return}
+  if(a==="del"){if(openId===v)openId=null;S.climbs=S.climbs.filter(c=>c.id!==v);save();render();toast(L("Climb removed","चढ़ाई हटाई गई"));return}
+  if(a==="day"){sel=v==="today"?todayIso():shift(sel,Number(v));if(sel>todayIso())sel=todayIso();render();return}
+  if(a==="apre"){const x=PRE[Number(v)];if(x){alTime=x[2];alLabel=S.lang==="hi"?x[1]:x[0];render()}return}
+  if(a==="aldaily"){alDaily=!alDaily;render();return}
+  if(a==="aladd"){
+    const lab=alLabel.trim().slice(0,40);
+    if(!/^\d{2}:\d{2}$/.test(alTime)||!lab){toast(L("Add a time and a label","समय और नाम लिखें"));return}
+    S.alarms=(S.alarms||[]).concat({id:Date.now().toString(36),time:alTime,label:lab,daily:alDaily});
+    alLabel="";save();render();toast(L("Alarm added to the list","अलार्म सूची में जुड़ा"));return}
+  if(a==="aldel"){S.alarms=(S.alarms||[]).filter(x=>x.id!==v);save();render();return}
+  if(a==="alcopy"){
+    const ta=$("#alreq"),txt=ta?ta.value:"";
+    const pick=()=>{if(ta){ta.focus();ta.select();try{ta.setSelectionRange(0,txt.length)}catch(e){}}toast(L("Select the text and copy it","टेक्स्ट चुनकर कॉपी करें"))};
+    try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(()=>toast(L("Copied. Paste it to Claude in the chat","कॉपी हुआ। Claude को चैट में भेजें")),pick)}else pick()}catch(e){pick()}
+    return}
+  if(a==="tog"){const d=dayOf(sel);d.k[v]=!d.k[v];save();render();return}
+  if(a==="cvs"){const i=Number(v);if(i>=0&&i<5){cvSel[i]=!cvSel[i];const keep=$("#ld")&&$("#ld").value;render();if(keep&&$("#ld"))$("#ld").value=keep}return}
+  if(a==="cvt"){const c=S.climbs.find(x=>x.id===v),i=Number(w);if(c&&i>=0&&i<5){const cv=(c.cv||[true,true,true,true,true]).slice();cv[i]=!cv[i];c.cv=cv;save();render()}return}
+  if(a==="jaap"){const n=Number(v),d=dayOf(sel);d.jaap=(d.jaap||0)+n;d.jl=(d.jl||[]).concat(n).slice(-30);save();render();return}
+  if(a==="jundo"){const d=dayOf(sel),n=(d.jl||[]).pop();if(n){d.jaap=Math.max(0,(d.jaap||0)-n);save();render()}return}
+  if(a==="jcustom"){
+    const n=Math.floor(Number($("#jc").value));
+    if(!(n>0&&n<=100000)){toast(L("Enter a count between 1 and 1,00,000","१ से १,००,००० के बीच संख्या लिखें"));return}
+    const d=dayOf(sel);d.jaap=(d.jaap||0)+n;d.jl=(d.jl||[]).concat(n).slice(-30);save();render();return}
+});
+document.addEventListener("input",ev=>{const t=ev.target;if(t.id==="alt")alTime=t.value;else if(t.id==="all")alLabel=t.value});
+document.addEventListener("keydown",ev=>{if((ev.key==="Enter"||ev.key===" ")&&ev.target.matches("a[data-act]")){ev.preventDefault();ev.target.click()}});
+
+/* ---------- account sync (optional, falls back to this device) ---------- */
+async function initDb(){
+  try{
+    if(!window.claude||!window.claude.use)return;
+    const [user,db]=await Promise.all([claude.use("user"),claude.use("db")]);
+    if(!user||!db)return;
+    const id=await user.id(); if(!id)return;
+    const r=db.doc("data/users/"+id+"/yatra");
+    const snap=await r.get();
+    ref=r;
+    if(snap.exists){
+      const o=norm(JSON.parse(JSON.stringify(snap.data())));
+      if(o.u>(S.u||0)){S=o;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+      else if((S.u||0)>o.u){save()}
+    }else if(S.u){save()}
+    synced=true; render();
+  }catch(e){}
+}
+render();
+Promise.race([initDb(),new Promise(r=>setTimeout(r,10000))]);
+</script>
+
+</body></html>
