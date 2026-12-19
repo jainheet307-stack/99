@@ -1,0 +1,48 @@
+name: Build Android APK
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "android/**"
+      - ".github/workflows/android-apk.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: android-actions/setup-android@v3
+      - name: Install Android SDK packages
+        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+      - name: Build APK
+        run: |
+          gradle --no-daemon -p android assembleDebug
+          cp android/app/build/outputs/apk/debug/app-debug.apk Navanu-Yatra.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Navanu-Yatra-APK
+          path: Navanu-Yatra.apk
+          if-no-files-found: error
+      - name: Publish latest APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh release view android-apk >/dev/null 2>&1; then
+            gh release create android-apk \
+              --title "Navanu Yatra Android APK" \
+              --notes "Installable Android APK. App content updates automatically when online." \
+              --prerelease
+          fi
+          gh release upload android-apk Navanu-Yatra.apk --clobber

@@ -1,0 +1,16 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.navanu.yatra"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.navanu.yatra"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+}
